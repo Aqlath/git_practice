@@ -1,3 +1,3 @@
 print("hello world")
 
-print("iam the one")
+print("iam the one who have knowledge")
