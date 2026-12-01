@@ -1,4 +1,5 @@
-def function(list_value):
-    print(list_value)
+def add(a,b):
+    return a+b
 
-print("mohammed aqlath")
+print(add(5,4))
+    
