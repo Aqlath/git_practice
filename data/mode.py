@@ -1,3 +1,3 @@
 print("hello world")
-print("mohammed aqlath a")
+print("aspiring data scientist and ai engineer")
 print("iam the one who have knowledge")
